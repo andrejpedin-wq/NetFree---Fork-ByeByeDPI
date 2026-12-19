@@ -30,6 +30,14 @@ app/src/main/
 └── res/                              # ресурсы: layouts, drawable, mipmap, themes, strings
 ```
 
+## Схема сборки (нативные компоненты)
+
+Схема соответствует upstream ByeByeDPI v.1.8.2 и специально не менялась:
+
+- `app/src/main/cpp/` — **CMake** собирает `libbyedpi` из vendored `byedpi` (`externalNativeBuild` в `app/build.gradle.kts`, точка входа `app/src/main/cpp/CMakeLists.txt`).
+- `app/src/main/jni/hev-socks5-tunnel/` — **ndk-build** собирает `libhev-socks5-tunnel` (задача `runNdkBuild` в `app/build.gradle.kts`, `APP_BUILD_SCRIPT=src/main/jni/Android.mk`, `NDK_APPLICATION_MK=src/main/jni/Application.mk`). Внутри vendored зависимости: `src/core` (hev-socks5-core), `third-part/{hev-task-system,lwip,yaml}`.
+- `jni/Application.mk` содержит `APP_CFLAGS` с `PKGNAME=io/github/romanvht/byedpi/core` (как в upstream) — это ожидаемо и не требует отдельного каталога `jni/byedpi`.
+
 ## Сборка через Gradle
 
 Требования:

@@ -20,6 +20,14 @@
 
 VPN, strategy and testing logic is unchanged. Native parts — [byedpi](https://github.com/hufrea/byedpi) and [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) — are vendored in the repository (pinned to the upstream ByeByeDPI v.1.8.2 revisions) and built with the NDK.
 
+## Build layout (native components)
+
+The layout matches upstream ByeByeDPI v.1.8.2 and is intentionally unchanged:
+
+- `app/src/main/cpp/` — **CMake** builds `libbyedpi` from the vendored `byedpi` sources (`externalNativeBuild` in `app/build.gradle.kts`, entry point `app/src/main/cpp/CMakeLists.txt`).
+- `app/src/main/jni/hev-socks5-tunnel/` — **ndk-build** builds `libhev-socks5-tunnel` (the `runNdkBuild` task in `app/build.gradle.kts`, `APP_BUILD_SCRIPT=src/main/jni/Android.mk`, `NDK_APPLICATION_MK=src/main/jni/Application.mk`). Vendored deps inside: `src/core` (hev-socks5-core), `third-part/{hev-task-system,lwip,yaml}`.
+- `jni/Application.mk` sets `APP_CFLAGS` with `PKGNAME=io/github/romanvht/byedpi/core` (as in upstream) — this is expected and does not require a separate `jni/byedpi` directory.
+
 ## Building with Gradle
 
 Requirements:
