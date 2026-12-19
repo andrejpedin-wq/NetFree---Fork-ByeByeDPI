@@ -4,6 +4,8 @@
 
 [English version](README-en.md)
 
+**Скачать APK:** [Releases → 1.4.4](https://github.com/andrejpedin-wq/NetFree---Fork-ByeByeDPI/releases) (Android 5.0+, `armeabi-v7a`, `arm64-v8a`, `x86`, `x86_64`).
+
 ## Что изменено относительно ByeByeDPI 1.8.2
 
 - Название приложения — **NetFree**, собственный package id `com.buddyapps.netfree`, своя иконка.
@@ -16,15 +18,15 @@
 - Обновлены карточки списков и результатов теста (скругление 20 dp, тонкая обводка, аккуратные цвета текста).
 - Тексты интерфейса: упоминания ByeByeDPI заменены на NetFree / «Обход DPI».
 
-Логика работы VPN, стратегий и тестов не менялась. Нативные компоненты — [byedpi](https://github.com/hufrea/byedpi) и [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) — подключаются как git-сабмодули и собираются NDK при сборке.
+Логика работы VPN, стратегий и тестов не менялась. Нативные компоненты — [byedpi](https://github.com/hufrea/byedpi) и [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) — включены в репозиторий как исходники (зафиксированы на upstream-ревизиях ByeByeDPI v.1.8.2) и собираются NDK при сборке.
 
 ## Структура
 
 ```
 app/src/main/
 ├── java/io/github/romanvht/byedpi/   # Kotlin-исходники (логика, MainActivity с анимациями)
-├── cpp/byedpi/                       # сабмодуль hufrea/byedpi
-├── jni/hev-socks5-tunnel/            # сабмодуль heiher/hev-socks5-tunnel
+├── cpp/byedpi/                       # исходники hufrea/byedpi (v.1.8.2)
+├── jni/hev-socks5-tunnel/            # исходники heiher/hev-socks5-tunnel (v.1.8.2)
 └── res/                              # ресурсы: layouts, drawable, mipmap, themes, strings
 ```
 
@@ -37,12 +39,9 @@ app/src/main/
 - NDK (side by side) и CMake 3.22.1 — проще всего установить через Android Studio (SDK Manager → SDK Tools) или `sdkmanager`.
 
 ```bash
-# 1. Клонировать репозиторий вместе с сабмодулями
-git clone --recursive https://github.com/<ваш-аккаунт>/netfree.git
-cd netfree
-
-# если клонировали без --recursive:
-git submodule update --init --recursive
+# 1. Клонировать репозиторий (нативные исходники уже внутри)
+git clone https://github.com/andrejpedin-wq/NetFree---Fork-ByeByeDPI.git
+cd NetFree---Fork-ByeByeDPI
 
 # 2. Создать local.properties с путём к Android SDK (или задать ANDROID_HOME)
 echo "sdk.dir=/path/to/Android/Sdk" > local.properties
@@ -53,6 +52,8 @@ echo "sdk.dir=/path/to/Android/Sdk" > local.properties
 ```
 
 Готовые APK появятся в `app/build/outputs/apk/debug/` и `app/build/outputs/apk/release/`.
+
+> Проверено не полностью: на машине автора сборка уверенно проходит Kotlin/dex-стадию, а нативная часть (byedpi + hev-socks5-tunnel через NDK/CMake) требует обычного x86_64 Linux/macOS/Windows с Android Studio или CI — в Termux/на Alpine CMake-бинарники SDK не запускаются.
 
 ### Подпись релиза
 

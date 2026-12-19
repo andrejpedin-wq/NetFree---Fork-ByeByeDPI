@@ -4,6 +4,8 @@
 
 [Русская версия](README.md)
 
+**Download APK:** [Releases → 1.4.4](https://github.com/andrejpedin-wq/NetFree---Fork-ByeByeDPI/releases) (Android 5.0+, `armeabi-v7a`, `arm64-v8a`, `x86`, `x86_64`).
+
 ## Changes compared to ByeByeDPI 1.8.2
 
 - App name **NetFree**, its own package id `com.buddyapps.netfree`, and its own icon.
@@ -16,7 +18,7 @@
 - Updated list and test-result cards (20 dp corners, thin outline, refined text colors).
 - UI strings: mentions of ByeByeDPI replaced with NetFree / "DPI bypass".
 
-VPN, strategy and testing logic is unchanged. Native parts — [byedpi](https://github.com/hufrea/byedpi) and [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) — are git submodules built with the NDK.
+VPN, strategy and testing logic is unchanged. Native parts — [byedpi](https://github.com/hufrea/byedpi) and [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) — are vendored in the repository (pinned to the upstream ByeByeDPI v.1.8.2 revisions) and built with the NDK.
 
 ## Building with Gradle
 
@@ -27,11 +29,8 @@ Requirements:
 - NDK (side by side) and CMake 3.22.1 — easiest via Android Studio (SDK Manager → SDK Tools) or `sdkmanager`.
 
 ```bash
-git clone --recursive https://github.com/<your-account>/netfree.git
-cd netfree
-
-# if cloned without --recursive:
-git submodule update --init --recursive
+git clone https://github.com/andrejpedin-wq/NetFree---Fork-ByeByeDPI.git
+cd NetFree---Fork-ByeByeDPI
 
 echo "sdk.dir=/path/to/Android/Sdk" > local.properties
 
@@ -39,7 +38,9 @@ echo "sdk.dir=/path/to/Android/Sdk" > local.properties
 ./gradlew assembleRelease    # release APK (signing required)
 ```
 
-Outputs go to `app/build/outputs/apk/debug/` and `app/build/outputs/apk/release/`. To sign a release build, add a `signingConfigs { create("release") { ... } }` block in `app/build.gradle.kts` and point `buildTypes.release.signingConfig` at it (see README.md for a sample).
+Outputs go to `app/build/outputs/apk/debug/` and `app/build/outputs/apk/release/`.
+
+> Note: builds were verified up to the Kotlin/dex stage on a minimal Linux host; the native part (byedpi + hev-socks5-tunnel via NDK/CMake) needs a regular x86_64 Linux/macOS/Windows machine or CI. To sign a release build, add a `signingConfigs { create("release") { ... } }` block in `app/build.gradle.kts` and point `buildTypes.release.signingConfig` at it (see README.md for a sample).
 
 ## License
 
