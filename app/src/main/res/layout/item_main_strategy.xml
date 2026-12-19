@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" android:layout_marginTop="4.0dp" android:background="@drawable/card_tile_bg" android:paddingStart="24.0dp" android:paddingEnd="24.0dp">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:ellipsize="end" android:textColor="?colorOnSurface" android:id="@+id/strategyName" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="14.0sp" android:ellipsize="end" android:textColor="?colorOnSurfaceVariant" android:id="@+id/strategyText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="3" />
+    </LinearLayout>
+    <View android:id="@+id/strategyDivider" android:background="?android:listDivider" android:layout_width="match_parent" android:layout_height="1.0dp" android:alpha="0.35" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+</LinearLayout>

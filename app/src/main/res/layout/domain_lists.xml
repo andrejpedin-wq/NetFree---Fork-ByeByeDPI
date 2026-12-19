@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@+id/add_new_list_button" android:background="?android:selectableItemBackground" android:padding="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="?android:textAppearanceListItem" android:textColor="?colorOnSurface" android:id="@+id/add_list_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/domain_list_add_new" />
+        <TextView android:textAppearance="?android:textAppearanceListItemSecondary" android:textColor="?colorOnSurfaceVariant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/domain_list_add_new_summary" android:layout_below="@id/add_list_title" />
+    </RelativeLayout>
+    <View android:background="?android:listDivider" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/domain_lists_recycler" android:padding="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

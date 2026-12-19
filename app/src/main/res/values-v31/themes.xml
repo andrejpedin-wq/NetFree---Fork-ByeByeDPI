@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ThemeOverlay.NetFree" parent="">
+        <item name="android:colorBackground">#F5FBF7</item>
+        <item name="android:textColorPrimary">#171D1A</item>
+        <item name="android:textColorSecondary">#3F4A44</item>
+        <item name="colorPrimary">#006B54</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#9FF2D2</item>
+        <item name="colorOnPrimaryContainer">#002116</item>
+        <item name="colorPrimaryInverse">#6EE7B7</item>
+        <item name="colorPrimaryFixed">#9FF2D2</item>
+        <item name="colorPrimaryFixedDim">#83D6B6</item>
+        <item name="colorOnPrimaryFixed">#002116</item>
+        <item name="colorOnPrimaryFixedVariant">#00513F</item>
+        <item name="colorSecondary">#006A64</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#A5EDE7</item>
+        <item name="colorOnSecondaryContainer">#00201E</item>
+        <item name="colorSecondaryFixed">#A5EDE7</item>
+        <item name="colorSecondaryFixedDim">#89D1CB</item>
+        <item name="colorOnSecondaryFixed">#00201E</item>
+        <item name="colorOnSecondaryFixedVariant">#00504B</item>
+        <item name="colorTertiary">#7A5900</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FFDF9C</item>
+        <item name="colorOnTertiaryContainer">#271900</item>
+        <item name="colorTertiaryFixed">#FFDF9C</item>
+        <item name="colorTertiaryFixedDim">#F0C05A</item>
+        <item name="colorOnTertiaryFixed">#271900</item>
+        <item name="colorOnTertiaryFixedVariant">#5D4300</item>
+        <item name="colorSurface">#F5FBF7</item>
+        <item name="colorOnSurface">#171D1A</item>
+        <item name="colorSurfaceVariant">#D9E5DD</item>
+        <item name="colorOnSurfaceVariant">#3F4A44</item>
+        <item name="colorSurfaceInverse">#2A322E</item>
+        <item name="colorOnSurfaceInverse">#ECF2EE</item>
+        <item name="colorSurfaceBright">#F5FBF7</item>
+        <item name="colorSurfaceDim">#D7E0DA</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFF</item>
+        <item name="colorSurfaceContainerLow">#EFF5F1</item>
+        <item name="colorSurfaceContainer">#E9F0EB</item>
+        <item name="colorSurfaceContainerHigh">#E1E9E4</item>
+        <item name="colorSurfaceContainerHighest">#DBE4DE</item>
+        <item name="colorOutline">#6F7B74</item>
+        <item name="colorOutlineVariant">#BFC9C2</item>
+        <item name="colorControlNormal">#3F4A44</item>
+        <item name="colorControlActivated">?colorPrimary</item>
+        <item name="colorControlHighlight">?colorSecondaryContainer</item>
+        <item name="colorAccent">?colorPrimary</item>
+        <item name="colorPrimaryDark">#00513F</item>
+        <item name="android:statusBarColor">#F5FBF7</item>
+        <item name="android:navigationBarColor">#F5FBF7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.ByeDPI" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar">
+        <item name="dynamicColorThemeOverlay">@style/ThemeOverlay.NetFree</item>
+        <item name="isMaterial3DynamicColorApplied">false</item>
+        <item name="android:colorBackground">#F5FBF7</item>
+        <item name="colorOnBackground">#171D1A</item>
+        <item name="colorPrimary">#006B54</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#9FF2D2</item>
+        <item name="colorOnPrimaryContainer">#002116</item>
+        <item name="colorPrimaryInverse">#6EE7B7</item>
+        <item name="colorPrimaryFixed">#9FF2D2</item>
+        <item name="colorPrimaryFixedDim">#83D6B6</item>
+        <item name="colorOnPrimaryFixed">#002116</item>
+        <item name="colorOnPrimaryFixedVariant">#00513F</item>
+        <item name="colorSecondary">#006A64</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#A5EDE7</item>
+        <item name="colorOnSecondaryContainer">#00201E</item>
+        <item name="colorSecondaryFixed">#A5EDE7</item>
+        <item name="colorSecondaryFixedDim">#89D1CB</item>
+        <item name="colorOnSecondaryFixed">#00201E</item>
+        <item name="colorOnSecondaryFixedVariant">#00504B</item>
+        <item name="colorTertiary">#7A5900</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FFDF9C</item>
+        <item name="colorOnTertiaryContainer">#271900</item>
+        <item name="colorTertiaryFixed">#FFDF9C</item>
+        <item name="colorTertiaryFixedDim">#F0C05A</item>
+        <item name="colorOnTertiaryFixed">#271900</item>
+        <item name="colorOnTertiaryFixedVariant">#5D4300</item>
+        <item name="colorSurface">#F5FBF7</item>
+        <item name="colorOnSurface">#171D1A</item>
+        <item name="colorSurfaceVariant">#D9E5DD</item>
+        <item name="colorOnSurfaceVariant">#3F4A44</item>
+        <item name="colorSurfaceInverse">#2A322E</item>
+        <item name="colorOnSurfaceInverse">#ECF2EE</item>
+        <item name="colorSurfaceBright">#F5FBF7</item>
+        <item name="colorSurfaceDim">#D7E0DA</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFF</item>
+        <item name="colorSurfaceContainerLow">#EFF5F1</item>
+        <item name="colorSurfaceContainer">#E9F0EB</item>
+        <item name="colorSurfaceContainerHigh">#E1E9E4</item>
+        <item name="colorSurfaceContainerHighest">#DBE4DE</item>
+        <item name="colorOutline">#6F7B74</item>
+        <item name="colorOutlineVariant">#BFC9C2</item>
+        <item name="android:textColorPrimary">#171D1A</item>
+        <item name="android:textColorSecondary">#3F4A44</item>
+        <item name="android:textAppearanceListItem">@style/TextPrimary</item>
+        <item name="android:textAppearanceListItemSmall">@style/TextSummary</item>
+        <item name="android:textAppearanceListItemSecondary">@style/TextSummary</item>
+        <item name="android:statusBarColor">#F5FBF7</item>
+        <item name="android:navigationBarColor">#F5FBF7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="alertDialogTheme">@style/CustomAlertDialog</item>
+        <item name="colorControlActivated">?colorPrimary</item>
+        <item name="colorControlHighlight">?colorSecondaryContainer</item>
+        <item name="materialCardViewStyle">@style/SmallShadowCard</item>
+        <item name="switchPreferenceStyle">@style/App.Preference.SwitchPreference</item>
+    </style>
+
+    <style name="AppToolbar" parent="Widget.Material3.Toolbar.Surface">
+        <item name="android:background">?attr/colorSurfaceContainer</item>
+    </style>
+
+    <style name="CircleButton" parent="Widget.Material3.Button.Icon">
+        <item name="cornerRadius">60dp</item>
+        <item name="android:textSize">0sp</item>
+    </style>
+
+    <style name="App.Preference.SwitchPreference" parent="Preference.SwitchPreference.Material">
+        <item name="android:widgetLayout">@layout/material_switch</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:windowBackground">@drawable/material_alert</item>
+        <item name="android:textColorPrimary">?attr/colorOnSurface</item>
+        <item name="android:textColorSecondary">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextPrimary" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextSummary" parent="TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="PillCard">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

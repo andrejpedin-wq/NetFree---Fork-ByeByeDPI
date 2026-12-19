@@ -1,0 +1,44 @@
+<resources>
+    <style name="Theme.ByeDPI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#00897b</item>
+        <item name="colorPrimaryVariant">#00695c</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#26a69a</item>
+        <item name="colorSecondaryVariant">#00796b</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:statusBarColor">#004d40</item>
+
+        <item name="colorSurface">#f3f8f6</item>
+        <item name="colorOnSurface">#212121</item>
+
+        <item name="materialCardViewStyle">@style/SmallShadowCard</item>
+    </style>
+
+    <style name="AppToolbar" parent="Widget.MaterialComponents.Toolbar.Primary" />
+
+    <style name="SmallShadowCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">?colorOutlineVariant</item>
+        <item name="cardBackgroundColor">?colorSurfaceContainerLow</item>
+    </style>
+
+    <style name="CircleButton" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">60dp</item>
+        <item name="android:textSize">0sp</item>
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorOnPrimary</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <!-- -->
+    </style>
+
+    <style name="PillCard">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

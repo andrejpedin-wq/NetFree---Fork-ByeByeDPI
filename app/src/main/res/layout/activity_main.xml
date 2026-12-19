@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/app_toolbar" />
+    <RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@+id/bottom_buttons" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/editor_button" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" app:cardCornerRadius="20.0dp" app:cardElevation="2.0dp" app:strokeWidth="1.0dp" app:strokeColor="?colorOutlineVariant" app:cardBackgroundColor="?colorSurfaceContainerLow">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_tune" android:contentDescription="@string/open_editor" app:tint="?colorPrimary" />
+                        <TextView android:textSize="14.0sp" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/open_editor" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/settings_button" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_weight="1.0" android:layout_marginStart="8.0dp" app:cardCornerRadius="20.0dp" app:cardElevation="2.0dp" app:strokeWidth="1.0dp" app:strokeColor="?colorOutlineVariant" app:cardBackgroundColor="?colorSurfaceContainerLow">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/baseline_settings_24" android:contentDescription="@string/title_settings" app:tint="?colorPrimary" />
+                        <TextView android:textSize="14.0sp" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/title_settings" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/cmd_buttons_row" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/test_proxy_button" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" app:cardCornerRadius="20.0dp" app:cardElevation="2.0dp" app:strokeWidth="1.0dp" app:strokeColor="?colorOutlineVariant" app:cardBackgroundColor="?colorSurfaceContainerLow">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_speed" android:contentDescription="@string/main_btn_test" app:tint="?colorPrimary" />
+                        <TextView android:textSize="14.0sp" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/main_btn_test" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/domain_lists_button" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_weight="1.0" android:layout_marginStart="8.0dp" app:cardCornerRadius="20.0dp" app:cardElevation="2.0dp" app:strokeWidth="1.0dp" app:strokeColor="?colorOutlineVariant" app:cardBackgroundColor="?colorSurfaceContainerLow">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_filter_list" android:contentDescription="@string/main_btn_list" app:tint="?colorPrimary" />
+                        <TextView android:textSize="14.0sp" android:textColor="?colorOnSurface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/main_btn_list" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/bottom_buttons">
+            <View android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="320.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" android:background="@drawable/hero_gradient" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/center_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/status_button_card" android:focusable="true" android:clickable="true" android:layout_width="160.0dp" android:layout_height="160.0dp" android:foreground="?selectableItemBackground" app:cardCornerRadius="80.0dp" app:cardElevation="12.0dp" app:strokeWidth="0.0dp" app:cardBackgroundColor="?colorPrimary">
+                        <ImageView android:layout_gravity="center" android:id="@+id/status_button_icon" android:layout_width="64.0dp" android:layout_height="64.0dp" android:src="@drawable/ic_power" android:contentDescription="@string/vpn_connect" app:tint="?colorOnPrimary" />
+                    </com.google.android.material.card.MaterialCardView>
+                    <ImageView android:layout_width="160.0dp" android:layout_height="160.0dp" android:layout_gravity="center" android:src="@drawable/power_ring" android:contentDescription="@null" />
+                </FrameLayout>
+                <com.google.android.material.textview.MaterialTextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="?colorOnSurface" android:id="@+id/status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+                <com.google.android.material.textview.MaterialTextView android:textSize="14.0sp" android:textColor="?colorOnSurfaceVariant" android:id="@+id/proxy_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+                <com.google.android.material.card.MaterialCardView android:id="@+id/strategy_button" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" app:cardElevation="2.0dp" app:strokeWidth="1.0dp" app:strokeColor="?colorOutlineVariant" app:cardBackgroundColor="?colorSurfaceContainerHigh" app:cardUseCompatPadding="true" app:shapeAppearanceOverlay="@style/PillCard">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:background="@drawable/status_chip_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="18.0dp" android:paddingEnd="18.0dp">
+                        <com.google.android.material.textview.MaterialTextView android:textSize="13.0sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center" android:id="@+id/strategy_button_name" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="260.0dp" android:maxLines="1" />
+                        <com.google.android.material.textview.MaterialTextView android:textSize="13.0sp" android:ellipsize="end" android:gravity="center" android:id="@+id/strategy_button_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="260.0dp" android:maxLines="2" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </FrameLayout>
+    </RelativeLayout>
+</LinearLayout>
