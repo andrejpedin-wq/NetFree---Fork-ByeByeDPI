@@ -1,0 +1,4 @@
+- Rebased on ByeByeDPI 1.8.2
+- Updated UI and connection animations
+- Improved stability and strategy handling
+- Prepared source distribution for F-Droid builds

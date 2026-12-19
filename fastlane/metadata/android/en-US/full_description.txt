@@ -1,0 +1,11 @@
+NetFree is an Android app that helps bypass DPI-based blocking by running a local ByeDPI proxy/VPN on your device.
+
+Features:
+- Local VPN mode and proxy mode
+- Built-in and custom DPI bypass strategies
+- Per-app VPN mode (whitelist/blacklist)
+- Domain lists and domain-specific strategy selection
+- Quick tile, autostart, and strategy testing tools
+- Based on the open-source ByeDPI and hev-socks5-tunnel projects
+
+NetFree does not provide a remote VPN server. It runs locally on your device and applies traffic desynchronization strategies to improve access to blocked resources.
